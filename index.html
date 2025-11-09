@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css.css">
+  <title>Pagina di Base</title>
+
+  <style>
+
+  </style>
+
+
+</head>
+
+<body>
+
+  <h1 class="centro">🔒Simulatore Firma Digitale RSA</h1>
+  <div class="finestra">
+    <h2>1️⃣Genera delle Chiavi</h2>
+    <button id="bottone"></button>
+    <div id="contenitore"></div>
+  </div>
+
+  <div class="finestra">
+    <h2>2️⃣Firma del Messaggio</h2>
+    <p>Messaggio da firmare:</p>
+    <input id="scrivi" type="text">
+    <button id="bottoneFirma">Firma il messaggio</button>
+    <div id="contenitore2"></div>
+  </div>
+
+  <div class="finestra">
+    <h2>3️⃣Verifica del Messaggio</h2>
+    <p>Messaggio ricevuto:</p>
+    <input id="ricevi" type="text">
+    <p>Firma ricevuta:</p>
+    <input id="Firma" type="text" style="pointer-events:none" readonly>
+    <button id="bottoneVerificaFirma">Verifica firma</button>
+    <div id="contenitore3"></div>
+
+  </div>
+
+
+  <script src=" js.js"></script>
+
+
+</body>
+
+</html>
